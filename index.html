@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elevate Your Sound | Iraq's Premier Piano & Guitar Boutique</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Spline 3D Viewer -->
+    <script type="module" src="https://unpkg.com/@splinetool/viewer@1.0.51/build/spline-viewer.js"></script>
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Background Animated Shapes -->
+    <div class="bg-shapes">
+        <div class="shape"><i class="fa-solid fa-music"></i></div>
+        <div class="shape"><i class="fa-solid fa-guitar"></i></div>
+        <div class="shape"><i class="fa-solid fa-circle"></i></div>
+        <div class="shape"><i class="fa-solid fa-play"></i></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">Maestro<span>.</span></a>
+            <ul class="nav-links">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#pianos">Pianos</a></li>
+                <li><a href="#guitars">Guitars</a></li>
+                <li><a href="#footer">Contact</a></li>
+            </ul>
+            <div class="nav-search">
+                <i class="fa-solid fa-search"></i>
+                <input id="search-input" type="text" placeholder="Search instruments...">
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="hero" class="container">
+        <div class="hero-content">
+            <h1 class="hero-title">Elevate Your Sound</h1>
+            <p class="hero-subtitle">Iraq's Premier Piano & Guitar Boutique. Discover world-class instruments curated for the discerning musician.</p>
+            <div class="hero-buttons">
+                <a href="#pianos" class="btn btn-black"><i class="fa-solid fa-music"></i> Shop Pianos</a>
+                <a href="#guitars" class="btn btn-red"><i class="fa-solid fa-guitar"></i> Shop Guitars</a>
+            </div>
+        </div>
+        <div class="hero-3d-container">
+            <img id="hero-img" src="assets/hero_image.png" alt="Hero Instruments" class="hero-image-anim" style="width:100%; height:100%; object-fit:cover; border-radius:12px;">
+        </div>
+    </header>
+
+    <!-- Products Section -->
+    <main id="main-content">
+        <section id="pianos" class="container">
+            <div class="section-header">
+                <h2 class="section-title">Premium Pianos</h2>
+                <p>Explore our master-crafted acoustic and digital pianos.</p>
+            </div>
+            <div class="product-grid" id="piano-grid">
+                <!-- Products will be dynamically injected here by app.js -->
+            </div>
+        </section>
+
+        <section id="guitars" class="container" style="padding-top: 4rem; padding-bottom: 6rem;">
+            <div class="section-header">
+                <h2 class="section-title">Elite Guitars</h2>
+                <p>Discover perfection in strings and wood.</p>
+            </div>
+            <div class="product-grid" id="guitar-grid">
+                <!-- Products will be dynamically injected here by app.js -->
+            </div>
+        </section>
+    </main>
+
+    <!-- Product Detail Modal -->
+    <div id="product-modal" class="modal-overlay">
+        <button class="close-modal"><i class="fa-solid fa-times"></i></button>
+        <div class="product-detail-container">
+            <div class="detail-gallery">
+                <img id="modal-img" class="detail-main-img" src="" alt="Product">
+            </div>
+            <div class="detail-info">
+                <span id="modal-category" class="detail-category">Category</span>
+                <h2 id="modal-title" class="detail-title">Product Name</h2>
+                <div id="modal-price" class="detail-price">$0</div>
+                <p id="modal-desc" class="detail-desc">Product description goes here.</p>
+                
+                <div id="modal-specs" class="detail-specs">
+                    <!-- Specs injected here -->
+                </div>
+
+                <div class="detail-actions">
+                    <a href="#" id="btn-wa" target="_blank" class="btn btn-whatsapp"><i class="fa-brands fa-whatsapp"></i> Order on WhatsApp</a>
+                    <a href="#" id="btn-ig" target="_blank" class="btn btn-instagram"><i class="fa-brands fa-instagram"></i> Direct Message</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer id="footer">
+        <div class="footer-content">
+            <div class="footer-col">
+                <h3>Maestro<span>.</span></h3>
+                <p>The ultimate destination for premium musical instruments in Iraq. Serving musicians with excellence.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h3>Locations</h3>
+                <p><i class="fa-solid fa-location-dot"></i> Mansour District, Baghdad, Iraq</p>
+                <p><i class="fa-solid fa-location-dot"></i> Empire World, Erbil, Kurdistan Region</p>
+            </div>
+            <div class="footer-col">
+                <h3>Contact</h3>
+                <p><i class="fa-solid fa-phone"></i> +964 7XX XXX XXXX</p>
+                <p><i class="fa-solid fa-envelope"></i> info@maestro-iraq.com</p>
+                <p><i class="fa-solid fa-clock"></i> Mon - Sat: 10:00 AM - 10:00 PM</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Maestro Piano & Guitar Boutique. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
